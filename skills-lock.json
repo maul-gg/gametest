@@ -1,0 +1,21 @@
+{
+  "skills": {
+    "game-testing": {
+      "commit": "4f872b82faabc6e4b51df61fa56a776390dcf8d4",
+      "computedHash": "fbab77d548784818d31400d5b3ca75f7c2d0489944f6210c31d57c15cf450e95",
+      "installMode": "copy",
+      "skillPath": "skills/game-testing/SKILL.md",
+      "source": "maul-gg/skills",
+      "sourceType": "github"
+    },
+    "java-code-style": {
+      "commit": "4f872b82faabc6e4b51df61fa56a776390dcf8d4",
+      "computedHash": "d2cc648fc11ac2654dac63a689c418cf96ede24eef278407ec2e7325aa73566e",
+      "installMode": "copy",
+      "skillPath": "skills/java-code-style/SKILL.md",
+      "source": "maul-gg/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
