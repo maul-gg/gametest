@@ -1,0 +1,13 @@
+[versions]
+axion-release = "1.21.5"
+fabric-loom = "1.20.2"
+minecraft = "26.4.1"
+plugin-publish = "2.2.1"
+
+[libraries]
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+
+[plugins]
+axion-release = { id = "pl.allegro.tech.build.axion-release", version.ref = "axion-release" }
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }
+plugin-publish = { id = "com.gradle.plugin-publish", version.ref = "plugin-publish" }
