@@ -19,6 +19,12 @@ dependencies {
     minecraft(libs.minecraft)
 }
 
+loom {
+    runs.configureEach {
+        generateRunConfig = false
+    }
+}
+
 gradlePlugin {
     website = "https://github.com/maul-gg/gametest"
     vcsUrl = "https://github.com/maul-gg/gametest.git"
