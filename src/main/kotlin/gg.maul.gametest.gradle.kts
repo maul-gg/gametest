@@ -14,8 +14,10 @@ val gameTest = tasks.register<GameTest>("gametest") {
     description = "Plays game tests with real Minecraft clients."
 
     tests.from(gameTests.java)
-    classpath.from(plugin, MinecraftClasspath.init(project))
+    classpath.from(plugin, gameTests.output, MinecraftClasspath.init(project))
     outputDirectory = layout.buildDirectory.dir("gametest")
+    clientDirectory = layout.projectDirectory.dir(".gradle/gametest")
+    reuseClients = true
 
     option("skipMultiplayerWarning", true)
     option("tutorialStep", "none")
